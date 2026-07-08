@@ -1,0 +1,6 @@
+# Geofeed - WISP Telecomunicaciones S.A.S. (RFC 8805)
+# Formato: Prefijo,Pais,Region,Ciudad,
+# CO = Colombia | CO-VAC = Valle del Cauca | Restrepo
+#
+38.236.160.0/24,CO,CO-VAC,Restrepo,
+38.199.238.0/24,CO,CO-VAC,Restrepo,
